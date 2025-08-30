@@ -1,0 +1,14 @@
+.ol-viewport {
+  position: relative;
+  overflow: hidden;
+}
+
+.ol-layer {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.ol-overlaycontainer {
+  z-index: 2000;
+}

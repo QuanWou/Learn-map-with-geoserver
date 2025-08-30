@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2" xmlns:ns2="http://www.google.com/kml/ext/2.2" xmlns:ns3="http://www.w3.org/2005/Atom" xmlns:ns4="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0">
+    <Document>
+        <LookAt>
+            <longitude>105.62086191659945</longitude>
+            <latitude>20.95806690126672</latitude>
+            <altitude>798.3070869179239</altitude>
+            <heading>0.0</heading>
+            <tilt>0.0</tilt>
+            <range>645.0739987698146</range>
+            <altitudeMode>clampToGround</altitudeMode>
+        </LookAt>
+        <NetworkLink>
+            <name>camhoang_ht</name>
+            <visibility>1</visibility>
+            <open>1</open>
+            <LookAt>
+                <longitude>105.62086190045399</longitude>
+                <latitude>20.958066912399758</latitude>
+                <altitude>953.1115369253149</altitude>
+                <heading>0.0</heading>
+                <tilt>0.0</tilt>
+                <range>770.1641141277613</range>
+                <altitudeMode>clampToGround</altitudeMode>
+            </LookAt>
+            <Url>
+                <href>http://localhost:8080/geoserver/vidu14/wms?service=wms&amp;request=GetMap&amp;version=1.1.1&amp;format=application/vnd.google-earth.kml+xml&amp;layers=camhoang_ht&amp;styles=vidu14:camhoanght&amp;height=2048&amp;width=2048&amp;transparent=false&amp;srs=EPSG:4326&amp;format_options=AUTOFIT:true;KMATTR:true;KMPLACEMARK:false;KMSCORE:40;MODE:refresh;SUPEROVERLAY:false</href>
+                <refreshInterval>0.0</refreshInterval>
+                <viewRefreshMode>onStop</viewRefreshMode>
+                <viewRefreshTime>1.0</viewRefreshTime>
+                <viewBoundScale>1.0</viewBoundScale>
+            </Url>
+        </NetworkLink>
+    </Document>
+</kml>
